@@ -2,3 +2,4 @@
 2) https://github.com/AUTOMATIC1111/stable-diffusion-webui/pull/5238 (Add AltDiffusion)
 3) https://github.com/AUTOMATIC1111/stable-diffusion-webui/pull/3264 (Add support for Tensorboard (training))
 4) https://github.com/AUTOMATIC1111/stable-diffusion-webui/pull/4176 (bump transformers version for better caching)
+5) https://github.com/AUTOMATIC1111/stable-diffusion-webui/pull/5796/files (Improve InvokeAI cross attention reliability and speed when using MPS for large images)
